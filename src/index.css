@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  body {
+    color: #1a1918;
+    background-color: #f4efea;
+    transition: background-color 0.3s, color 0.3s;
+    overflow-x: hidden;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f4efea;
+}
+::-webkit-scrollbar-thumb {
+  background: #c85a32;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a84522;
+}
+
+.bg-cream-main {
+  color: #1a1918;
+  background-color: #f4efea;
+}
+
+.bg-obsidian-main {
+  color: #f4efea;
+  background-color: #0d0e11;
+}
+
+.bg-terracotta-main {
+  color: #fff;
+  background-color: #c85a32;
+}
+
+.text-terracotta {
+  color: #c85a32;
+}
+
+.text-gold {
+  color: #d99f53;
+}
+
+.border-cream-dark {
+  border-color: #1a19181f;
+}
+
+.border-obsidian-light {
+  border-color: #f4efea1f;
+}
+
+.orbit-ring {
+  border: 1px solid #c85a3240;
+  border-radius: 50%;
+}
+
+.orbit-ring-dark {
+  border: 1px solid #f4efea26;
+  border-radius: 50%;
+}
+
+.font-display-hero {
+  letter-spacing: -0.04em;
+  font-weight: 900;
+  line-height: 0.88;
+}
+
+.tracked-subheading {
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
