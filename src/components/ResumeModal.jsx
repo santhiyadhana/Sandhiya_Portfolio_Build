@@ -18,7 +18,7 @@ export default function ResumeModal({ isOpen, onClose }) {
         initial={{ opacity: 0, scale: 0.95 }}
         animate={{ opacity: 1, scale: 1 }}
         exit={{ opacity: 0, scale: 0.95 }}
-        className="glass-card max-w-4xl w-full max-h-[92vh] overflow-y-auto rounded-3xl border border-slate-700 shadow-2xl relative p-6 sm:p-10 space-y-8 bg-[#090d16]"
+        className="max-w-4xl w-full max-h-[92vh] overflow-y-auto rounded-3xl border border-slate-700 shadow-2xl relative p-6 sm:p-10 space-y-8 bg-obsidian-modal"
       >
         <div className="flex items-center justify-between border-b border-slate-800 pb-4 print:hidden">
           <div className="flex items-center gap-2">

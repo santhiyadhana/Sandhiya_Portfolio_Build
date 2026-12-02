@@ -9,13 +9,13 @@ export default function Projects() {
   return (
     <section
       id="work"
-      className="relative bg-[#F4EFEA] py-28 border-b border-[#1A1918]/10"
+      className="relative bg-cream py-28 border-b border-ink/10"
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
-        <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mb-16 pb-6 border-b border-[#1A1918]/10">
+        <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mb-16 pb-6 border-b border-ink/10">
           <div className="flex items-center gap-3">
-            <span className="w-6 h-[2px] bg-[#C85A32]" />
-            <span className="tracked-subheading text-[#C85A32]">
+            <span className="w-6 h-[2px] bg-terracotta" />
+            <span className="text-[0.7rem] font-bold uppercase tracking-[0.25em] text-terracotta">
               FEATURED SOFTWARE PROJECTS
             </span>
           </div>
@@ -24,7 +24,7 @@ export default function Projects() {
             href="https://github.com/santhiyadhana"
             target="_blank"
             rel="noreferrer"
-            className="flex items-center gap-2 text-xs font-black tracking-widest uppercase text-[#1A1918] hover:text-[#C85A32] transition-colors"
+            className="flex items-center gap-2 text-xs font-black tracking-widest uppercase text-ink hover:text-terracotta transition-colors"
           >
             <span>VIEW ALL WORK</span>
             <ArrowUpRight className="w-4 h-4" />
@@ -42,24 +42,24 @@ export default function Projects() {
               onClick={() => setSelectedProject(project)}
               className="group cursor-pointer space-y-3"
             >
-              <div className="relative aspect-video rounded-xl overflow-hidden bg-[#1A1918] border border-[#1A1918]/20 shadow-md">
+              <div className="relative aspect-video rounded-xl overflow-hidden bg-ink border border-ink/20 shadow-md">
                 <img
                   src={project.image}
                   alt={project.title}
                   className="w-full h-full object-cover opacity-90 group-hover:scale-105 group-hover:opacity-100 transition-all duration-500"
                 />
                 <div className="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors flex items-center justify-center">
-                  <div className="w-10 h-10 rounded-full bg-[#F4EFEA] text-[#1A1918] flex items-center justify-center shadow-lg group-hover:bg-[#C85A32] group-hover:text-white transition-all transform group-hover:scale-110">
+                  <div className="w-10 h-10 rounded-full bg-cream text-ink flex items-center justify-center shadow-lg group-hover:bg-terracotta group-hover:text-white transition-all transform group-hover:scale-110">
                     <Play className="w-4 h-4 fill-current ml-0.5" />
                   </div>
                 </div>
               </div>
 
               <div>
-                <h3 className="text-sm font-extrabold text-[#1A1918] group-hover:text-[#C85A32] transition-colors uppercase tracking-tight">
+                <h3 className="text-sm font-extrabold text-ink group-hover:text-terracotta transition-colors uppercase tracking-tight">
                   {project.title}
                 </h3>
-                <p className="text-[11px] font-bold text-[#7A7875] tracking-wider uppercase">
+                <p className="text-[11px] font-bold text-ink-subtle tracking-wider uppercase">
                   {project.category}
                 </p>
               </div>
@@ -74,28 +74,28 @@ export default function Projects() {
                 initial={{ opacity: 0, scale: 0.9 }}
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.9 }}
-                className="bg-[#F4EFEA] text-[#1A1918] max-w-3xl w-full max-h-[90vh] overflow-y-auto rounded-3xl border border-[#1A1918]/20 shadow-2xl relative p-6 sm:p-8 space-y-6"
+                className="bg-cream text-ink max-w-3xl w-full max-h-[90vh] overflow-y-auto rounded-3xl border border-ink/20 shadow-2xl relative p-6 sm:p-8 space-y-6"
               >
                 <button
                   onClick={() => setSelectedProject(null)}
-                  className="absolute top-6 right-6 p-2 rounded-full bg-[#1A1918] text-white hover:bg-[#C85A32] transition-colors"
+                  className="absolute top-6 right-6 p-2 rounded-full bg-ink text-white hover:bg-terracotta transition-colors"
                 >
                   <X className="w-5 h-5" />
                 </button>
 
                 <div className="space-y-2 pr-10">
-                  <span className="px-3 py-1 rounded-full bg-[#C85A32] text-white font-mono text-[10px] uppercase font-bold">
+                  <span className="px-3 py-1 rounded-full bg-terracotta text-white font-mono text-[10px] uppercase font-bold">
                     {selectedProject.category}
                   </span>
-                  <h3 className="text-2xl sm:text-3xl font-extrabold text-[#1A1918] uppercase">
+                  <h3 className="text-2xl sm:text-3xl font-extrabold text-ink uppercase">
                     {selectedProject.title}
                   </h3>
-                  <p className="text-xs font-bold text-[#C85A32]">
+                  <p className="text-xs font-bold text-terracotta">
                     {selectedProject.subtitle}
                   </p>
                 </div>
 
-                <div className="rounded-2xl overflow-hidden border border-[#1A1918]/20 max-h-72 bg-black">
+                <div className="rounded-2xl overflow-hidden border border-ink/20 max-h-72 bg-black">
                   <img
                     src={selectedProject.image}
                     alt={selectedProject.title}
@@ -103,37 +103,37 @@ export default function Projects() {
                   />
                 </div>
 
-                <div className="space-y-4 text-xs sm:text-sm text-[#52504D]">
+                <div className="space-y-4 text-xs sm:text-sm text-ink-muted">
                   <p className="leading-relaxed">{selectedProject.details.overview}</p>
 
                   <div className="space-y-2 pt-2">
-                    <h4 className="font-extrabold text-[#1A1918] text-xs uppercase tracking-wider">
+                    <h4 className="font-extrabold text-ink text-xs uppercase tracking-wider">
                       Key Features:
                     </h4>
                     <div className="space-y-1.5 pl-2">
                       {selectedProject.details.keyFeatures.map((feature, index) => (
                         <div key={index} className="flex items-start gap-2 text-xs">
-                          <span className="w-1.5 h-1.5 rounded-full bg-[#C85A32] mt-1.5 shrink-0" />
+                          <span className="w-1.5 h-1.5 rounded-full bg-terracotta mt-1.5 shrink-0" />
                           <span>{feature}</span>
                         </div>
                       ))}
                     </div>
                   </div>
 
-                  <div className="p-4 rounded-xl bg-[#EFE9E1] border border-[#1A1918]/10 space-y-1 font-mono text-xs">
-                    <div className="font-bold text-[#1A1918]">Architecture:</div>
-                    <div className="text-[#52504D]">
+                  <div className="p-4 rounded-xl bg-cream-soft border border-ink/10 space-y-1 font-mono text-xs">
+                    <div className="font-bold text-ink">Architecture:</div>
+                    <div className="text-ink-muted">
                       {selectedProject.details.architecture}
                     </div>
                   </div>
                 </div>
 
-                <div className="flex justify-end pt-4 border-t border-[#1A1918]/10">
+                <div className="flex justify-end pt-4 border-t border-ink/10">
                   <a
                     href={selectedProject.githubUrl}
                     target="_blank"
                     rel="noreferrer"
-                    className="px-6 py-2.5 rounded-full bg-[#1A1918] text-white text-xs font-bold uppercase hover:bg-[#C85A32] transition-colors"
+                    className="px-6 py-2.5 rounded-full bg-ink text-white text-xs font-bold uppercase hover:bg-terracotta transition-colors"
                   >
                     View Code on GitHub
                   </a>

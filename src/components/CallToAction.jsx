@@ -2,7 +2,7 @@ import { ArrowRight } from 'lucide-react';
 
 export default function CallToAction() {
   return (
-    <section className="relative bg-[#C85A32] text-white py-20 overflow-hidden">
+    <section className="relative bg-terracotta text-white py-20 overflow-hidden">
       <div className="absolute -left-20 top-1/2 -translate-y-1/2 w-96 h-96 rounded-full border border-white/20 pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
@@ -18,10 +18,10 @@ export default function CallToAction() {
 
           <a
             href="#contact"
-            className="px-8 py-4 rounded-full bg-[#1A1918] hover:bg-black text-white text-xs font-black tracking-widest uppercase transition-all duration-300 shadow-2xl hover:scale-105 flex items-center gap-3 shrink-0"
+            className="px-8 py-4 rounded-full bg-ink hover:bg-black text-white text-xs font-black tracking-widest uppercase transition-all duration-300 shadow-2xl hover:scale-105 flex items-center gap-3 shrink-0"
           >
             <span>GET IN TOUCH</span>
-            <ArrowRight className="w-4 h-4 text-[#C85A32]" />
+            <ArrowRight className="w-4 h-4 text-terracotta" />
           </a>
         </div>
       </div>

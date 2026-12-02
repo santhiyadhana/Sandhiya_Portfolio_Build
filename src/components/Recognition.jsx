@@ -26,16 +26,16 @@ export default function Recognition() {
   return (
     <section
       id="coding"
-      className="relative bg-[#0D0E11] text-[#F4EFEA] py-24 border-b border-white/10"
+      className="relative bg-obsidian text-cream py-24 border-b border-white/10"
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
         <div className="text-center max-w-xl mx-auto mb-16 space-y-3">
           <div className="flex items-center justify-center gap-3">
-            <span className="w-6 h-[2px] bg-[#C85A32]" />
-            <span className="tracked-subheading text-[#C85A32]">
+            <span className="w-6 h-[2px] bg-terracotta" />
+            <span className="text-[0.7rem] font-bold uppercase tracking-[0.25em] text-terracotta">
               ACCOLADES &amp; METRICS
             </span>
-            <span className="w-6 h-[2px] bg-[#C85A32]" />
+            <span className="w-6 h-[2px] bg-terracotta" />
           </div>
           <h2 className="text-2xl sm:text-3xl font-black text-white uppercase tracking-tight">
             COMPETITIVE &amp; SPORTS RECOGNITION
@@ -50,9 +50,9 @@ export default function Recognition() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: index * 0.15 }}
-              className="p-8 rounded-3xl bg-[#13151A] border border-white/10 space-y-4 relative group hover:border-[#C85A32]/50 transition-all"
+              className="p-8 rounded-3xl bg-obsidian-card border border-white/10 space-y-4 relative group hover:border-terracotta/50 transition-all"
             >
-              <div className="text-[#C85A32]">
+              <div className="text-terracotta">
                 <Quote className="w-8 h-8 rotate-180" />
               </div>
 
@@ -61,10 +61,10 @@ export default function Recognition() {
               </p>
 
               <div className="pt-4 border-t border-white/10 space-y-1">
-                <div className="text-xs font-black text-[#C85A32] uppercase tracking-wider">
+                <div className="text-xs font-black text-terracotta uppercase tracking-wider">
                   {item.title}
                 </div>
-                <div className="text-[11px] font-mono text-[#D99F53] font-bold">
+                <div className="text-[11px] font-mono text-gold font-bold">
                   {item.highlight}
                 </div>
               </div>
