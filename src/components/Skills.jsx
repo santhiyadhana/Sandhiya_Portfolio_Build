@@ -10,17 +10,17 @@ const proficiencySkills = [
 ];
 
 const pipelineSteps = [
-  { title: 'IDEATION', icon: <Lightbulb className="w-4 h-4 text-[#D99F53]" /> },
-  { title: 'ARCHITECTURE', icon: <Layers className="w-4 h-4 text-[#D99F53]" /> },
-  { title: 'DEVELOPMENT', icon: <CodeXml className="w-4 h-4 text-[#D99F53]" /> },
-  { title: 'DEPLOYMENT', icon: <Send className="w-4 h-4 text-[#D99F53]" /> },
+  { title: 'IDEATION', icon: <Lightbulb className="w-4 h-4 text-gold" /> },
+  { title: 'ARCHITECTURE', icon: <Layers className="w-4 h-4 text-gold" /> },
+  { title: 'DEVELOPMENT', icon: <CodeXml className="w-4 h-4 text-gold" /> },
+  { title: 'DEPLOYMENT', icon: <Send className="w-4 h-4 text-gold" /> },
 ];
 
 export default function Skills() {
   return (
     <section
       id="skills"
-      className="relative bg-[#0D0E11] text-[#F4EFEA] py-28 border-b border-white/10"
+      className="relative bg-obsidian text-cream py-28 border-b border-white/10"
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
@@ -32,8 +32,8 @@ export default function Skills() {
             className="lg:col-span-6 space-y-6"
           >
             <div className="flex items-center gap-3">
-              <span className="w-6 h-[2px] bg-[#C85A32]" />
-              <span className="tracked-subheading text-[#C85A32]">
+              <span className="w-6 h-[2px] bg-terracotta" />
+              <span className="text-[0.7rem] font-bold uppercase tracking-[0.25em] text-terracotta">
                 SKILLS &amp; PROFICIENCY
               </span>
             </div>
@@ -47,7 +47,7 @@ export default function Skills() {
                 <div key={skill.name} className="space-y-2">
                   <div className="flex justify-between items-center text-xs font-extrabold tracking-wider text-white">
                     <span>{skill.name}</span>
-                    <span className="font-mono text-[#D99F53]">{skill.level}%</span>
+                    <span className="font-mono text-gold">{skill.level}%</span>
                   </div>
                   <div className="h-1.5 w-full bg-white/10 rounded-full overflow-hidden">
                     <motion.div
@@ -55,7 +55,7 @@ export default function Skills() {
                       whileInView={{ width: `${skill.level}%` }}
                       viewport={{ once: true }}
                       transition={{ duration: 1, delay: 0.2 }}
-                      className="h-full bg-[#D99F53] rounded-full"
+                      className="h-full bg-gold rounded-full"
                     />
                   </div>
                 </div>
@@ -70,7 +70,7 @@ export default function Skills() {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="lg:col-span-6 space-y-8"
           >
-            <p className="text-xs sm:text-sm text-[#9E9B97] leading-relaxed font-normal">
+            <p className="text-xs sm:text-sm text-silver leading-relaxed font-normal">
               Years of academic coursework and hands-on internship experience across full-stack systems—merging technical precision with robust software design patterns.
             </p>
 
@@ -80,21 +80,21 @@ export default function Skills() {
                   <div className="w-8 h-8 rounded-full border border-white/20 flex items-center justify-center bg-white/5">
                     {step.icon}
                   </div>
-                  <span className="text-[9px] font-black tracking-widest text-[#9E9B97] uppercase">
+                  <span className="text-[9px] font-black tracking-widest text-silver uppercase">
                     {step.title}
                   </span>
                 </div>
               ))}
             </div>
 
-            <div className="relative h-44 rounded-2xl overflow-hidden border border-white/10 bg-[#13151A]">
+            <div className="relative h-44 rounded-2xl overflow-hidden border border-white/10 bg-obsidian-card">
               <img
                 src="/assets/terracotta_landscape.png"
                 alt="Architectural Portal"
                 className="w-full h-full object-cover opacity-60"
               />
-              <div className="absolute inset-0 bg-gradient-to-r from-[#0D0E11] via-transparent to-transparent" />
-              <div className="absolute bottom-4 left-4 text-xs font-mono text-[#D99F53] font-bold">
+              <div className="absolute inset-0 bg-gradient-to-r from-obsidian via-transparent to-transparent" />
+              <div className="absolute bottom-4 left-4 text-xs font-mono text-gold font-bold">
                 SYSTEM PIPELINE • VERIFIED CODE
               </div>
             </div>

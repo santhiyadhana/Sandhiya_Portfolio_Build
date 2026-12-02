@@ -17,7 +17,7 @@ export default function App() {
   const [isResumeOpen, setIsResumeOpen] = useState(false);
 
   return (
-    <div className="min-h-screen relative font-sans bg-[#F4EFEA] text-[#1A1918] selection:bg-[#C85A32] selection:text-white">
+    <div className="min-h-screen relative font-sans bg-cream text-ink selection:bg-terracotta selection:text-white">
       <Background3D />
       <Navbar openResume={() => setIsResumeOpen(true)} />
       <main className="relative z-10">
